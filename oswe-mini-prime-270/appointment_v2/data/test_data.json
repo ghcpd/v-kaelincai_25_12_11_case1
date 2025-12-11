@@ -1,0 +1,7 @@
+[
+  {"customer":"Alice","datetime":"2026-01-01T10:00:00"},
+  {"customer":"Bob","datetime":"2026-01-02T09:00:00"},
+  {"customer":"Delayed","datetime":"2026-01-03T09:00:00"},
+  {"customer":"Charlie","datetime":"2026-01-04T09:00:00"},
+  {"customer":"Eve","datetime":"2026-01-05T14:00:00"}
+]

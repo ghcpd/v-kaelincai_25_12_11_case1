@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Appointment Booking System</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📅 Appointment Booking System</h1>
+            <p class="subtitle">Book your appointment with our reliable service</p>
+        </header>
+
+        <div class="booking-section">
+            <h2>Select Date and Time</h2>
+            <div class="date-selection">
+                <label for="appointment-date">Select Date:</label>
+                <input type="text" id="appointment-date" placeholder="Click to select date">
+            </div>
+            <div id="slots-container" class="slots-grid">
+                <p class="loading">Select a date to view available slots...</p>
+            </div>
+        </div>
+
+        <div class="booking-form" id="booking-form" style="display: none;">
+            <h3>Book Appointment</h3>
+            <form id="book-form">
+                <input type="hidden" id="selected-slot-id">
+                <div class="form-group">
+                    <label for="customer-name">Your Name:</label>
+                    <input type="text" id="customer-name" required>
+                </div>
+                <button type="submit" class="btn-primary">Book Appointment</button>
+            </form>
+            <div id="booking-status" class="status-message"></div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>

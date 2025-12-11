@@ -1,0 +1,34 @@
+{
+  "cases": [
+    {
+      "id": "basic-1",
+      "when": "2025-12-20T10:00:00",
+      "customer": "Alice Demo",
+      "notify_behavior": "ok"
+    },
+    {
+      "id": "idempotent-1",
+      "when": "2025-12-20T11:00:00",
+      "customer": "Bob Replay",
+      "notify_behavior": "ok"
+    },
+    {
+      "id": "flaky-notify",
+      "when": "2025-12-20T12:00:00",
+      "customer": "Charlie Retry",
+      "notify_behavior": "flaky"
+    },
+    {
+      "id": "timeout-cb",
+      "when": "2025-12-20T13:00:00",
+      "customer": "Dana Timeout",
+      "notify_behavior": "delay"
+    },
+    {
+      "id": "compensate-1",
+      "when": "2025-12-20T14:00:00",
+      "customer": "Eve Compensate",
+      "notify_behavior": "fail"
+    }
+  ]
+}

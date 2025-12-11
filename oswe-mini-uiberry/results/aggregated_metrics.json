@@ -1,0 +1,3 @@
+{
+  "note": "Aggregated metrics will be written here after test runs (p50/p95 latencies, error counts, retries)."
+}

@@ -1,0 +1,160 @@
+{
+  "metrics": {
+    "appointments": 8,
+    "circuit_failures": 5,
+    "circuit_open_until": "2025-12-11T02:38:15.303594Z",
+    "circuit_state": "OPEN",
+    "created": 8,
+    "idempotent_replays": 1,
+    "notification_attempts": 14,
+    "notification_failures": 13,
+    "notification_retries": 8,
+    "outbox_len": 22
+  },
+  "outbox": {
+    "len": 22,
+    "outbox": [
+      {
+        "appointment_id": "8ee2374554ae4339a4afa3bc2b7fce04",
+        "attempt": 1,
+        "status_code": 200,
+        "type": "notification_attempt",
+        "when": "2025-12-11T02:37:58.407075Z"
+      },
+      {
+        "appointment_id": "8ee2374554ae4339a4afa3bc2b7fce04",
+        "type": "notification_success",
+        "when": "2025-12-11T02:37:58.407075Z"
+      },
+      {
+        "appointment_id": "f150b1c9b5234414a37f9eb3085245c3",
+        "attempt": 1,
+        "status_code": 200,
+        "type": "notification_attempt",
+        "when": "2025-12-11T02:37:58.422368Z"
+      },
+      {
+        "appointment_id": "f150b1c9b5234414a37f9eb3085245c3",
+        "type": "notification_success",
+        "when": "2025-12-11T02:37:58.422368Z"
+      },
+      {
+        "appointment_id": "4d72c94c59de487c9fea28441ed0aa84",
+        "attempt": 1,
+        "status_code": 500,
+        "type": "notification_attempt",
+        "when": "2025-12-11T02:37:58.427057Z"
+      },
+      {
+        "appointment_id": "4d72c94c59de487c9fea28441ed0aa84",
+        "attempt": 2,
+        "status_code": 500,
+        "type": "notification_attempt",
+        "when": "2025-12-11T02:37:58.638749Z"
+      },
+      {
+        "appointment_id": "4d72c94c59de487c9fea28441ed0aa84",
+        "attempt": 3,
+        "status_code": 200,
+        "type": "notification_attempt",
+        "when": "2025-12-11T02:37:59.070681Z"
+      },
+      {
+        "appointment_id": "4d72c94c59de487c9fea28441ed0aa84",
+        "type": "notification_success",
+        "when": "2025-12-11T02:37:59.070681Z"
+      },
+      {
+        "appointment_id": "7662ffd4cb6f451eb5ce16d892bf8a6d",
+        "attempt": 1,
+        "error": "HTTPConnectionPool(host='127.0.0.1', port=55002): Read timed out. (read timeout=0.6)",
+        "type": "notification_error",
+        "when": "2025-12-11T02:38:00.737890Z"
+      },
+      {
+        "appointment_id": "7662ffd4cb6f451eb5ce16d892bf8a6d",
+        "attempt": 2,
+        "error": "HTTPConnectionPool(host='127.0.0.1', port=55002): Read timed out. (read timeout=0.6)",
+        "type": "notification_error",
+        "when": "2025-12-11T02:38:01.553831Z"
+      },
+      {
+        "appointment_id": "7662ffd4cb6f451eb5ce16d892bf8a6d",
+        "attempt": 3,
+        "error": "HTTPConnectionPool(host='127.0.0.1', port=55002): Read timed out. (read timeout=0.6)",
+        "type": "notification_error",
+        "when": "2025-12-11T02:38:02.586111Z"
+      },
+      {
+        "action": "cancel",
+        "appointment_id": "7662ffd4cb6f451eb5ce16d892bf8a6d",
+        "type": "compensation",
+        "when": "2025-12-11T02:38:03.390102Z"
+      },
+      {
+        "appointment_id": "d12d5156f758493ba3ef5e885dd5aa2e",
+        "attempt": 1,
+        "error": "HTTPConnectionPool(host='127.0.0.1', port=55002): Read timed out. (read timeout=0.6)",
+        "type": "notification_error",
+        "when": "2025-12-11T02:38:04.220979Z"
+      },
+      {
+        "appointment_id": "d12d5156f758493ba3ef5e885dd5aa2e",
+        "attempt": 2,
+        "error": "HTTPConnectionPool(host='127.0.0.1', port=55002): Read timed out. (read timeout=0.6)",
+        "type": "notification_error",
+        "when": "2025-12-11T02:38:05.037775Z"
+      },
+      {
+        "appointment_id": "d12d5156f758493ba3ef5e885dd5aa2e",
+        "attempt": 3,
+        "error": "HTTPConnectionPool(host='127.0.0.1', port=55002): Read timed out. (read timeout=0.6)",
+        "type": "notification_error",
+        "when": "2025-12-11T02:38:06.053074Z"
+      },
+      {
+        "action": "cancel",
+        "appointment_id": "d12d5156f758493ba3ef5e885dd5aa2e",
+        "type": "compensation",
+        "when": "2025-12-11T02:38:06.857275Z"
+      },
+      {
+        "appointment_id": "f3b78d8bb489489685a49c19429148c4",
+        "attempt": 1,
+        "error": "HTTPConnectionPool(host='127.0.0.1', port=55002): Read timed out. (read timeout=0.6)",
+        "type": "notification_error",
+        "when": "2025-12-11T02:38:07.670396Z"
+      },
+      {
+        "appointment_id": "f3b78d8bb489489685a49c19429148c4",
+        "attempt": 2,
+        "error": "HTTPConnectionPool(host='127.0.0.1', port=55002): Read timed out. (read timeout=0.6)",
+        "type": "notification_error",
+        "when": "2025-12-11T02:38:08.489411Z"
+      },
+      {
+        "appointment_id": "f3b78d8bb489489685a49c19429148c4",
+        "attempt": 3,
+        "error": "HTTPConnectionPool(host='127.0.0.1', port=55002): Read timed out. (read timeout=0.6)",
+        "type": "notification_error",
+        "when": "2025-12-11T02:38:09.500363Z"
+      },
+      {
+        "action": "cancel",
+        "appointment_id": "f3b78d8bb489489685a49c19429148c4",
+        "type": "compensation",
+        "when": "2025-12-11T02:38:10.304447Z"
+      },
+      {
+        "appointment_id": "b52c828b20ac444eaa653b43e3214282",
+        "type": "notification_skipped",
+        "when": "2025-12-11T02:38:10.520975Z"
+      },
+      {
+        "appointment_id": "3f7186a1adfe438783e15c5844926389",
+        "type": "notification_skipped",
+        "when": "2025-12-11T02:38:10.739936Z"
+      }
+    ]
+  }
+}

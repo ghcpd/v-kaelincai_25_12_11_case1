@@ -1,0 +1,82 @@
+{
+  "description": "Canonical test data for order filter functionality",
+  "orders": [
+    {
+      "id": "ORD-001",
+      "date": "2025-12-01",
+      "customer": "John Doe",
+      "amount": 150.00,
+      "status": "completed"
+    },
+    {
+      "id": "ORD-002",
+      "date": "2025-12-05",
+      "customer": "Jane Smith",
+      "amount": 299.99,
+      "status": "pending"
+    },
+    {
+      "id": "ORD-003",
+      "date": "2025-12-08",
+      "customer": "Bob Johnson",
+      "amount": 75.50,
+      "status": "completed"
+    },
+    {
+      "id": "ORD-004",
+      "date": "2025-12-10",
+      "customer": "Alice Brown",
+      "amount": 425.00,
+      "status": "shipped"
+    },
+    {
+      "id": "ORD-005",
+      "date": "2025-12-11",
+      "customer": "Charlie Wilson",
+      "amount": 189.99,
+      "status": "completed"
+    }
+  ],
+  "test_cases": [
+    {
+      "name": "happy_path_valid_date_range",
+      "preconditions": "User on dashboard, today is 2025-12-11",
+      "steps": ["Select start_date=2025-12-05", "Select end_date=2025-12-10", "Click Apply Filter"],
+      "expected_result": "API returns 3 orders (ORD-002, ORD-003, ORD-004)",
+      "crash_points": ["Invalid date format", "Start date > end date"],
+      "acceptance": "✅ order_count == 3"
+    },
+    {
+      "name": "empty_result_not_error",
+      "preconditions": "No orders in date range 2025-12-20 to 2025-12-25",
+      "steps": ["Select start_date=2025-12-20", "Select end_date=2025-12-25", "Click Apply Filter"],
+      "expected_result": "API returns 200 with {orders: [], count: 0}",
+      "crash_points": ["Treating empty result as error"],
+      "acceptance": "✅ status_code == 200 AND count == 0"
+    },
+    {
+      "name": "timezone_edge_case_dst",
+      "preconditions": "Order on DST boundary (2025-03-09), user in PST",
+      "steps": ["Filter by 2025-03-08 to 2025-03-09"],
+      "expected_result": "API returns order with correct date (UTC comparison)",
+      "crash_points": ["Timezone conversion errors", "DST boundary misalignment"],
+      "acceptance": "✅ All returned orders match UTC range"
+    },
+    {
+      "name": "idempotency_duplicate_request",
+      "preconditions": "First request with requestId=A returns {count: 3}",
+      "steps": ["Send request with same requestId=A", "Measure latency"],
+      "expected_result": "Second request returns cached response < 5ms",
+      "crash_points": ["Cache miss on duplicate", "Different response on duplicate"],
+      "acceptance": "✅ latency < 5ms AND data identical"
+    },
+    {
+      "name": "retry_exponential_backoff",
+      "preconditions": "API fails first 2 attempts, succeeds on 3rd",
+      "steps": ["Send filter request", "Wait 1s + retry", "Wait 2s + retry", "Succeeds"],
+      "expected_result": "Total latency ~3s, NOT 10s timeout",
+      "crash_points": ["No retry", "Linear backoff instead of exponential"],
+      "acceptance": "✅ 2500ms < latency < 4000ms"
+    }
+  ]
+}

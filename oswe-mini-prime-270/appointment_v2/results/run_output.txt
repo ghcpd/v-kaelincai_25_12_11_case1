@@ -1,0 +1,5 @@
+.....                                                                    [100%]
+- generated xml file: c:\BugBash\workSpace2\OSWE VS Code Prime\appointment_v2\results\results.xml -
+5 passed in 39.27s
+.                                                                        [100%]
+1 passed in 2.14s

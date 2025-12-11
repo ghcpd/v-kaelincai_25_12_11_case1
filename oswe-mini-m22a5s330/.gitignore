@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Environments
+.env
+.env.*
+.venv/
+ENV/
+.envrc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# Logs & temp
+*.log
+*.tmp
+*.bak
+logs/
+
+# Build outputs
+build/
+dist/
+*.egg-info/
+
+# Data & results
+*.csv
+*.tsv
+*.xlsx
+*.json
+*.db
+*.sqlite
+*.pickle
+*.pkl
+
+# Misc
+nohup.out

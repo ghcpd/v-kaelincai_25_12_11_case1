@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# VSCode
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment
+.env
+venv/
+ENV/
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# Data
+*.csv
+*.tsv
+*.xls
+*.xlsx
+*.db
+*.sqlite
+*.h5
+*.json
+*.parquet
+*.pickle
+*.pkl
+
+# Results
+results/
+logs/
+
+# Misc
+*.bak
+*.swp
+*.tmp
+~*
